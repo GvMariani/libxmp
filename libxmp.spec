@@ -4,7 +4,7 @@
 
 Summary:	Extended Module Player Library
 Name:	libxmp
-Version:	4.7.2
+Version:	4.7.4
 Release:	1
 # most of the source is LGPLv2+, exceptions:
 # src/filter.c: MIT
@@ -13,16 +13,16 @@ Release:	1
 # src/depackers/mmcmp.c: MIT
 # src/depackers/ppdepack.c: Public domain
 # src/depackers/unzoo.c: MIT
-License:	BSD and LGPLv2+ and MIT and Public Domain
+License:	BSD-Advertising-Acknowledgement and LGPL-2.0-or-later and MIT and Public Domain
 Group:	Sound
 Url:		https://xmp.sourceforge.net/
 Source0:	http://download.sourceforge.net/xmp/%{name}-%{version}.tar.gz
 BuildRequires:	autoconf
 BuildRequires:	automake
 BuildRequires:	libtool-base
+BuildRequires:	locales-extra-charsets
 BuildRequires:	slibtool
 BuildRequires:	make
-BuildRequires:		locales-extra-charsets
 
 %description
 This is a library that renders module files to PCM data. It supports over 90
